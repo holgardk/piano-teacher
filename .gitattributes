@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# the sources of the classical pieces stay as they were downloaded
+library/classical/** -text
+# they are not our code, and the songs are made from them: GitHub leaves both out of its statistics and folds the songs in a pull request
+library/classical/** linguist-vendored
+content/songs/** linguist-generated

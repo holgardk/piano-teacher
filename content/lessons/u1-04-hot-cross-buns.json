@@ -1,0 +1,196 @@
+{
+ "id": "u1-04-hot-cross-buns",
+ "unit": 1,
+ "order": 4,
+ "title": "Hot Cross Buns",
+ "icon": "🍞",
+ "say": {
+  "intro": "Let's play Hot Cross Buns!",
+  "success": "Yum! You played a whole song!",
+  "tip": "Three fingers: 3, 2, 1."
+ },
+ "range": [
+  60,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 2
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 2
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 2
+  }
+ ],
+ "bpm": 60,
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ]
+}

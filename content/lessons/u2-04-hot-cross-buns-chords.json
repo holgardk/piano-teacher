@@ -1,0 +1,299 @@
+{
+ "id": "u2-04-hot-cross-buns-chords",
+ "unit": 2,
+ "order": 4,
+ "title": "Hot Cross Buns with chords",
+ "icon": "🍞",
+ "say": {
+  "intro": "The right hand plays the tune, and the left hand plays the chords!",
+  "success": "Yum! Buns with chords taste even better!",
+  "tip": "Play the chords softly, so that you can hear the tune."
+ },
+ "range": [
+  48,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    60
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    60
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    60
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "beats": 0.5,
+   "lens": [
+    2,
+    2,
+    2,
+    0.5
+   ],
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    53,
+    55,
+    62
+   ],
+   "finger": [
+    2,
+    1,
+    2
+   ],
+   "beats": 0.5,
+   "lens": [
+    2,
+    2,
+    0.5
+   ],
+   "hands": [
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    60
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  }
+ ],
+ "bpm": 60,
+ "timeSig": [
+  4,
+  4
+ ],
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ],
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

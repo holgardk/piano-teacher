@@ -1,0 +1,79 @@
+{
+ "id": "u1-01-middle-c",
+ "unit": 1,
+ "order": 1,
+ "title": "Find Middle C",
+ "icon": "⭐",
+ "say": {
+  "intro": "Find the glowing key. Press it with your thumb!",
+  "success": "You found Middle C!",
+  "tip": "Right thumb on the red key."
+ },
+ "range": [
+  60,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  }
+ ],
+ "bpm": 60,
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ]
+}

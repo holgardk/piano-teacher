@@ -1,0 +1,186 @@
+{
+ "id": "u2-02-c-chord",
+ "unit": 2,
+ "order": 2,
+ "title": "The C Chord",
+ "icon": "☘️",
+ "say": {
+  "intro": "Three keys together are a chord. First one by one, then all three!",
+  "success": "You played a chord! Three keys, one big sound!",
+  "tip": "Fingers 5, 3 and 1. Fingers 2 and 4 wait above their keys."
+ },
+ "range": [
+  48,
+  60
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    48
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    55
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    48,
+    55
+   ],
+   "finger": [
+    5,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    48
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    52
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    55
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "C"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "C"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "C"
+  }
+ ],
+ "bpm": 60,
+ "timeSig": [
+  4,
+  4
+ ],
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

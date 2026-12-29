@@ -1,0 +1,46 @@
+{
+  "name": "piano-teacher",
+  "version": "0.11.1",
+  "private": true,
+  "type": "module",
+  "description": "A piano teacher for young children that runs at home: the next key lights up and the song waits for it",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/holgardk/piano-teacher.git"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "tsx server/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "e2e": "vite build && bash tools/e2e.sh",
+    "songs": "tsx tools/make-songs.ts",
+    "emulate": "tsx tools/emulator.ts",
+    "deploy": "bash tools/deploy.sh"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "@fastify/websocket": "^11.3.8",
+    "@tonejs/midi": "^2.0.28",
+    "fast-xml-parser": "^5.12.2",
+    "fastify": "^5.12.10",
+    "fflate": "^0.8.4",
+    "preact": "^11.3.0",
+    "tsx": "^4.23.16",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

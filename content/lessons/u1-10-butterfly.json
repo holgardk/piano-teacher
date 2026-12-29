@@ -1,0 +1,209 @@
+{
+ "id": "u1-10-butterfly",
+ "unit": 1,
+ "order": 8,
+ "title": "Butterfly",
+ "icon": "🦋",
+ "say": {
+  "intro": "Two hands, like the wings of a butterfly! Press both keys together. Thumbs first!",
+  "success": "You played with both hands! The butterfly can fly!",
+  "tip": "Both hands use the same finger."
+ },
+ "range": [
+  48,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    55,
+    60
+   ],
+   "finger": [
+    1,
+    1
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    53,
+    62
+   ],
+   "finger": [
+    2,
+    2
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    52,
+    64
+   ],
+   "finger": [
+    3,
+    3
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    50,
+    65
+   ],
+   "finger": [
+    4,
+    4
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    48,
+    67
+   ],
+   "finger": [
+    5,
+    5
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    50,
+    65
+   ],
+   "finger": [
+    4,
+    4
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    52,
+    64
+   ],
+   "finger": [
+    3,
+    3
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    53,
+    62
+   ],
+   "finger": [
+    2,
+    2
+   ],
+   "beats": 1,
+   "hands": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    55,
+    60
+   ],
+   "finger": [
+    1,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "R"
+   ]
+  }
+ ],
+ "bpm": 60,
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ],
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

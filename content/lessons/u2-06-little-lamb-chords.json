@@ -1,0 +1,442 @@
+{
+ "id": "u2-06-little-lamb-chords",
+ "unit": 2,
+ "order": 6,
+ "title": "Little Lamb with chords",
+ "icon": "🐑",
+ "say": {
+  "intro": "Now both hands! The right hand sings, and the chords whisper.",
+  "success": "Baa baa! Now it sounds like a whole band!",
+  "tip": "One chord with the first note of every bar."
+ },
+ "range": [
+  48,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    64
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    3
+   ],
+   "beats": 1,
+   "lens": [
+    4,
+    4,
+    4,
+    1
+   ],
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    64
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    3
+   ],
+   "beats": 1,
+   "lens": [
+    4,
+    4,
+    4,
+    1
+   ],
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 2
+  },
+  {
+   "pitches": [
+    53,
+    55,
+    62
+   ],
+   "finger": [
+    2,
+    1,
+    2
+   ],
+   "beats": 1,
+   "lens": [
+    4,
+    4,
+    1
+   ],
+   "hands": [
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 2
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    64
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    3
+   ],
+   "beats": 1,
+   "lens": [
+    4,
+    4,
+    4,
+    1
+   ],
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    67
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    67
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 2
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    64
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    3
+   ],
+   "beats": 1,
+   "lens": [
+    4,
+    4,
+    4,
+    1
+   ],
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    64
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    3
+   ],
+   "beats": 1,
+   "lens": [
+    4,
+    4,
+    4,
+    1
+   ],
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    53,
+    55,
+    62
+   ],
+   "finger": [
+    2,
+    1,
+    2
+   ],
+   "beats": 1,
+   "lens": [
+    4,
+    4,
+    1
+   ],
+   "hands": [
+    "L",
+    "L",
+    "R"
+   ]
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55,
+    60
+   ],
+   "finger": [
+    5,
+    3,
+    1,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "R"
+   ]
+  }
+ ],
+ "bpm": 60,
+ "timeSig": [
+  4,
+  4
+ ],
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ],
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

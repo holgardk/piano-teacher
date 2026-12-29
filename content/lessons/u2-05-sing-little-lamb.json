@@ -1,0 +1,200 @@
+{
+ "id": "u2-05-sing-little-lamb",
+ "unit": 2,
+ "order": 5,
+ "title": "Sing Little Lamb",
+ "icon": "🎤",
+ "say": {
+  "intro": "Sing about the little lamb, and your left hand plays the chords!",
+  "success": "You can sing and play at the same time!",
+  "tip": "Press a chord, sing, and press the next one."
+ },
+ "range": [
+  48,
+  60
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "Mary"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "little"
+  },
+  {
+   "pitches": [
+    53,
+    55
+   ],
+   "finger": [
+    2,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L"
+   ],
+   "word": "little"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "little"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "Mary"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "little"
+  },
+  {
+   "pitches": [
+    53,
+    55
+   ],
+   "finger": [
+    2,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L"
+   ],
+   "word": "fleece"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "snow"
+  }
+ ],
+ "bpm": 60,
+ "timeSig": [
+  4,
+  4
+ ],
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

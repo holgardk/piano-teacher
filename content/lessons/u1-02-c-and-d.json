@@ -1,0 +1,97 @@
+{
+ "id": "u1-02-c-and-d",
+ "unit": 1,
+ "order": 2,
+ "title": "C and D",
+ "icon": "🐣",
+ "say": {
+  "intro": "Press the glowing keys. Thumb, then pointer finger.",
+  "success": "Two keys, nice playing!",
+  "tip": "Thumb is 1, pointer is 2."
+ },
+ "range": [
+  60,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  }
+ ],
+ "bpm": 60,
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ]
+}

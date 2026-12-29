@@ -1,0 +1,29 @@
+name: Suggest a song
+description: A song that everybody should have in the library
+labels: [song]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Everybody who downloads the app gets the songs of the library, so they have to be free for everybody. A song that only you may use can be imported in the app
+        and stays at home.
+  - type: input
+    id: song
+    attributes:
+      label: Song
+      placeholder: title, and who wrote it
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where is it printed?
+      description: >-
+        A link to a score that may be copied: published more than 95 years ago by people who died more than 70 years ago, or under CC0, CC BY or CC BY-SA.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this one?
+      description: For example how hard it is, or what a child learns from it.

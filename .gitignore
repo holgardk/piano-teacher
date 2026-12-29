@@ -1,0 +1,11 @@
+node_modules
+dist
+data
+shots
+.env
+deploy.env
+CLAUDE.local.md
+.claude/settings.local.json
+*.log
+.venv
+__pycache__

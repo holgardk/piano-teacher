@@ -1,0 +1,16 @@
+# Starts the Piano Node together with the computer. How to install it: README.md
+[Unit]
+Description=Piano Node (USB-MIDI to Piano Teacher)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/piano-node.env
+ExecStart=/usr/bin/python3 /opt/piano-node/piano_node.py
+Restart=always
+RestartSec=3
+DynamicUser=yes
+SupplementaryGroups=audio
+
+[Install]
+WantedBy=multi-user.target

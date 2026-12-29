@@ -1,0 +1,41 @@
+name: I tried it with a piano
+description: What worked and what did not. This helps most of all, also when everything worked
+labels: [piano]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for trying it. This page is public, so please leave out names, photos and results of children.
+  - type: input
+    id: piano
+    attributes:
+      label: Piano
+      placeholder: make and model
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How is it connected?
+      options:
+        - plugged into the computer that shows the app
+        - through a Piano Node
+        - in another way
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser that show the app
+      placeholder: laptop with Windows 11, Chrome
+  - type: textarea
+    id: result
+    attributes:
+      label: What worked, and what did not?
+      description: Does every key arrive? Does the screen react at once? Does the sound come from the piano, or from both?
+    validations:
+      required: true
+  - type: textarea
+    id: child
+    attributes:
+      label: How did the child get along?
+      description: Only if you like, and without a name. The age, what was fun, and where it got stuck.

@@ -1,0 +1,178 @@
+{
+ "id": "u2-03-rocking-boat",
+ "unit": 2,
+ "order": 3,
+ "title": "Rocking Boat",
+ "icon": "⛵",
+ "say": {
+  "intro": "The boat rocks from one chord to the other. Your thumb plays every time!",
+  "success": "You can change chords! Many songs need only these two.",
+  "tip": "C chord: fingers 5, 3, 1. G7 chord: fingers 2, 1."
+ },
+ "range": [
+  48,
+  60
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "C"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "C"
+  },
+  {
+   "pitches": [
+    53,
+    55
+   ],
+   "finger": [
+    2,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ],
+   "word": "G7"
+  },
+  {
+   "pitches": [
+    53,
+    55
+   ],
+   "finger": [
+    2,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ],
+   "word": "G7"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "C"
+  },
+  {
+   "pitches": [
+    53,
+    55
+   ],
+   "finger": [
+    2,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ],
+   "word": "G7"
+  },
+  {
+   "pitches": [
+    48,
+    52,
+    55
+   ],
+   "finger": [
+    5,
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L",
+    "L"
+   ],
+   "word": "C"
+  }
+ ],
+ "bpm": 60,
+ "timeSig": [
+  4,
+  4
+ ],
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

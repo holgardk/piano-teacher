@@ -1,0 +1,158 @@
+{
+ "id": "u1-08-left-hand-walk",
+ "unit": 1,
+ "order": 5,
+ "title": "Left Hand Walk",
+ "icon": "🐾",
+ "say": {
+  "intro": "Now your left hand goes for a walk. Start with the thumb!",
+  "success": "Your left hand can walk too!",
+  "tip": "The left thumb is 1 too."
+ },
+ "range": [
+  48,
+  60
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    55
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    53
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    52
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    50
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    48
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    50
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    52
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    53
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    55
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L"
+   ]
+  }
+ ],
+ "bpm": 60,
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

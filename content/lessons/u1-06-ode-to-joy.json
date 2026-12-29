@@ -1,0 +1,313 @@
+{
+ "id": "u1-06-ode-to-joy",
+ "unit": 1,
+ "order": 10,
+ "title": "Song of Joy",
+ "icon": "🎉",
+ "say": {
+  "intro": "This song is very famous. Follow the glowing keys.",
+  "success": "You played a song by Beethoven!",
+  "tip": "Go slowly. It is fine to wait."
+ },
+ "range": [
+  60,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    65
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    67
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    67
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    65
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 2
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    65
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    67
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    67
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    65
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1.5
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 0.5
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 2
+  }
+ ],
+ "bpm": 60,
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ]
+}

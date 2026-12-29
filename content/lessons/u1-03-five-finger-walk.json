@@ -1,0 +1,124 @@
+{
+ "id": "u1-03-five-finger-walk",
+ "unit": 1,
+ "order": 3,
+ "title": "Finger Walk",
+ "icon": "🚶",
+ "say": {
+  "intro": "Walk up the keys, one finger at a time.",
+  "success": "You walked all the way up and down!",
+  "tip": "Each finger gets its own key."
+ },
+ "range": [
+  60,
+  72
+ ],
+ "steps": [
+  {
+   "pitches": [
+    60,
+    62,
+    64,
+    65,
+    67
+   ],
+   "finger": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "kind": "position"
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    65
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    67
+   ],
+   "finger": [
+    5
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    65
+   ],
+   "finger": [
+    4
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    64
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    62
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1
+  },
+  {
+   "pitches": [
+    60
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 2
+  }
+ ],
+ "bpm": 60,
+ "hand": [
+  60,
+  62,
+  64,
+  65,
+  67
+ ]
+}

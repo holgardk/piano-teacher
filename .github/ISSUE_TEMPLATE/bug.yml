@@ -1,0 +1,37 @@
+name: Something does not work
+description: A mistake in the app, or something a child did not understand
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for telling us. This page is public, so please leave out names, photos and results of children.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: A picture of the screen helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      placeholder: |
+        1. Open the library
+        2. Choose a song for both hands
+        3. ...
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: laptop with Windows 11, Chrome
+  - type: input
+    id: piano
+    attributes:
+      label: Piano, and how it is connected
+      placeholder: plugged into the laptop, through a Piano Node, or none
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: It is at the bottom of the grown-up area (⚙️).

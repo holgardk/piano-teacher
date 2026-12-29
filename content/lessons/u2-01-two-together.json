@@ -1,0 +1,177 @@
+{
+ "id": "u2-01-two-together",
+ "unit": 2,
+ "order": 1,
+ "title": "Two Together",
+ "icon": "🍒",
+ "say": {
+  "intro": "First one key, then the other, then both together, like two cherries!",
+  "success": "Two keys, one sound! Well done, left hand!",
+  "tip": "Press both keys at the same time and listen: two sounds in one."
+ },
+ "range": [
+  48,
+  60
+ ],
+ "steps": [
+  {
+   "pitches": [
+    48,
+    50,
+    52,
+    53,
+    55
+   ],
+   "finger": [
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   "kind": "position",
+   "hands": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    52
+   ],
+   "finger": [
+    3
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    55
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    52,
+    55
+   ],
+   "finger": [
+    3,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    53
+   ],
+   "finger": [
+    2
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    55
+   ],
+   "finger": [
+    1
+   ],
+   "beats": 1,
+   "hands": [
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    53,
+    55
+   ],
+   "finger": [
+    2,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    52,
+    55
+   ],
+   "finger": [
+    3,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    53,
+    55
+   ],
+   "finger": [
+    2,
+    1
+   ],
+   "beats": 2,
+   "hands": [
+    "L",
+    "L"
+   ]
+  },
+  {
+   "pitches": [
+    52,
+    55
+   ],
+   "finger": [
+    3,
+    1
+   ],
+   "beats": 4,
+   "hands": [
+    "L",
+    "L"
+   ]
+  }
+ ],
+ "bpm": 60,
+ "timeSig": [
+  4,
+  4
+ ],
+ "leftHand": [
+  48,
+  50,
+  52,
+  53,
+  55
+ ]
+}

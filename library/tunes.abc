@@ -1,0 +1,887 @@
+% Beginner tunes: one melody for the right hand, in a key that is easy for small hands, and at the end some of
+% them again with a simple left hand: first one key for each bar, then the two chords of unit 2 of the lessons.
+% Every melody follows the score named under S:, moved to an easier key. None is written from memory.
+% %%icon tells the song to a child who cannot read yet.
+% %%id is the song's id in the app. Never change one: the children's progress is stored under it.
+
+X:1
+%%id lightly-row
+%%icon 🚣
+T:Lightly Row
+C:Traditional
+S:https://de.wikipedia.org/wiki/Hänschen_klein
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+G E E2 | F D D2 | C D E F | G G G2 |
+w: Light-ly row, light-ly row, o'er the glas-sy waves we go;
+G E E2 | F D D2 | C E G G | C4 |
+w: smooth-ly glide, smooth-ly glide, on the si-lent tide.
+D D D D | D E F2 | E E E E | E F G2 |
+w: Let the winds and wa-ters be min-gled with our mel-o-dy;
+G E E2 | F D D2 | C E G G | C4 |]
+w: sing and float, sing and float, in our lit-tle boat.
+
+X:2
+%%id aunt-rhody
+%%icon 🦢
+T:Go Tell Aunt Rhody
+C:Traditional
+S:https://abcnotation.com/tunePage?a=sniff.numachi.com/~rickheit/dtrad/abc_dtrad.tar.gz/abc_dtrad/AUNTRODY/0000
+M:4/4
+L:1/4
+Q:1/4=96
+K:C
+E2 E D | C2 C2 | D2 D F | E D C2 |
+w: Go tell Aunt Rho-dy, go tell Aunt Rho-_dy,
+G2 G F | E2 C C | D F E D | C4 |]
+w: go tell Aunt Rho-dy the old gray goose is dead.
+
+X:3
+%%id bee-song
+%%icon 🐝
+T:Bee Song (Summ, summ, summ)
+C:Traditional
+S:https://de.wikipedia.org/wiki/Summ,_summ,_summ
+N:The English words were written for this app and have its licence.
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+G2 F2 | E2 z2 | D E F D | C2 z2 |
+w: Buzz, buzz, buzz! Bu-sy lit-tle bee!
+E F G E | D E F D | E F G E | D E F D |
+w: Fly a-round the flow'rs so yel-low, you're a hap-py lit-tle fel-low.
+G2 F2 | E2 z2 | D E F D | C2 z2 |]
+w: Buzz, buzz, buzz! Bu-sy lit-tle bee!
+
+X:4
+%%id cuckoo
+%%icon 🐦
+T:Cuckoo
+C:Traditional
+S:https://de.wikipedia.org/wiki/Kuckuck,_Kuckuck,_ruft’s_aus_dem_Wald
+N:The English words were written for this app and have its licence.
+M:3/4
+L:1/4
+Q:1/4=108
+K:C
+G E z | G E z | D C D | C3 |
+w: Cuck-oo! Cuck-oo! Calls from the tree.
+D D E | F2 D | E E F | G2 E |
+w: Let us go sing-ing, danc-ing and spring-ing.
+G2 E | G2 E | F E D | C3 |]
+w: Spring-time, spring-time, soon you will see!
+
+X:5
+%%id au-clair-de-la-lune
+%%icon 🌙
+T:Au clair de la lune (first part)
+C:Traditional
+S:https://fr.wikipedia.org/wiki/Au_clair_de_la_lune
+N:The English words were written for this app and have its licence.
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+C C C D | E2 D2 | C E D D | C4 |
+w: In the sil-ver moon-light, Pier-rot, my good friend,
+C C C D | E2 D2 | C E D D | C4 |]
+w: lend to me your pen-cil, I've a note to send.
+
+X:6
+%%id when-the-saints
+%%icon 🎺
+T:When the Saints Go Marching In
+C:Traditional
+S:https://de.wikipedia.org/wiki/When_the_Saints_Go_Marching_In
+M:4/4
+L:1/4
+Q:1/4=120
+K:C
+z C E F | G4 | z C E F | G4 |
+w: Oh when the saints go march-ing in,
+z C E F | G2 E2 | C2 E2 | D4 |
+w: oh when the saints go march-ing in,
+z E E D | C4 | E2 G2 | G F3 |
+w: I want to be in that num-ber,
+z2 E F | G2 E2 | C2 D2 | C4 |]
+w: when the saints go march-ing in.
+
+X:7
+%%id jingle-bells
+%%icon 🔔
+T:Jingle Bells (chorus)
+C:James Lord Pierpont
+S:https://pages.cpsc.ucalgary.ca/~bdstephe/217_F26/jingle_bells_with_lyrics.abc
+M:4/4
+L:1/4
+Q:1/4=120
+K:C
+E E E2 | E E E2 | E G C>D | E4 |
+w: Jin-gle bells, jin-gle bells, jin-gle all the way!
+F F F>F | F E E E/E/ | E D D E | D2 G2 |
+w: Oh, what fun it is to ride in a one-horse o-pen sleigh, hey!
+E E E2 | E E E2 | E G C>D | E4 |
+w: Jin-gle bells, jin-gle bells, jin-gle all the way!
+F F F>F | F E E E/E/ | G G F D | C4 |]
+w: Oh, what fun it is to ride in a one-horse o-pen sleigh!
+
+X:8
+%%id ode-to-joy
+%%icon 😊
+T:Ode to Joy
+C:Ludwig van Beethoven
+S:https://en.wikipedia.org/wiki/Ode_to_Joy
+N:The tie into the last line is left out.
+M:4/4
+L:1/4
+Q:1/4=108
+K:C
+E E F G | G F E D | C C D E | E>D D2 |
+E E F G | G F E D | C C D E | D>C C2 |
+D D E C | D E/F/ E C | D E/F/ E D | C D G,2 |
+E E F G | G F E D | C C D E | D>C C2 |]
+
+X:9
+%%id london-bridge
+%%icon 🌉
+T:London Bridge
+C:Traditional
+S:https://en.wikipedia.org/wiki/London_Bridge_Is_Falling_Down
+M:4/4
+L:1/4
+Q:1/4=108
+K:C
+G>A G F | E F G2 | D E F2 | E F G2 |
+w: Lon-don Bridge is fall-ing down, fall-ing down, fall-ing down,
+G>A G F | E F G2 | D2 G2 | E C3 |]
+w: Lon-don Bridge is fall-ing down, my fair la-dy.
+
+X:10
+%%id twinkle-twinkle
+%%icon ⭐
+T:Twinkle, Twinkle, Little Star
+C:Traditional
+S:https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+C C G G | A A G2 | F F E E | D D C2 |
+w: Twin-kle, twin-kle, lit-tle star, how I won-der what you are!
+G G F F | E E D2 | G G F F | E E D2 |
+w: Up a-bove the world so high, like a dia-mond in the sky.
+C C G G | A A G2 | F F E E | D D C2 |]
+w: Twin-kle, twin-kle, lit-tle star, how I won-der what you are!
+
+X:11
+%%id ducklings
+%%icon 🦆
+T:All My Little Ducklings
+C:Traditional
+S:https://de.wikipedia.org/wiki/Alle_meine_Entchen
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+C D E F | G2 G2 | A A A A | G4 | A A A A | G4 |
+w: All my lit-tle duck-lings swim-ming on the lake, swim-ming on the lake,
+F F F F | E2 E2 | D D D D | C4 |]
+w: heads are in the wa-ter, tails are in the air.
+
+X:12
+%%id rain-rain
+%%icon 🌧️
+T:Rain, Rain, Go Away
+C:Traditional
+S:https://en.wikipedia.org/wiki/Rain_Rain_Go_Away
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+G2 E2 | G G E2 | G G E A | G G E2 |
+w: Rain, rain, go a-way, come a-gain an-oth-er day.
+F F D D | F F D2 | G F E D | E C C2 |]
+w: All the chil-dren want to play: rain,_ rain,_ go a-way!
+
+X:13
+%%id frere-jacques
+%%icon 🛏️
+T:Are You Sleeping? (Frère Jacques)
+C:Traditional
+S:https://en.wikipedia.org/wiki/Frère_Jacques
+M:4/4
+L:1/4
+Q:1/4=108
+K:C
+C D E C | C D E C | E F G2 | E F G2 |
+w: Are you sleep-ing? Are you sleep-ing? Broth-er John, Broth-er John!
+G/A/G/F/ E C | G/A/G/F/ E C | C G, C2 | C G, C2 |]
+w: Morn-ing bells are ring-ing, morn-ing bells are ring-ing: ding, dang, dong, ding, dang, dong.
+
+X:14
+%%id row-your-boat
+%%icon ⛵
+T:Row, Row, Row Your Boat
+C:Traditional
+S:https://en.wikipedia.org/wiki/Row,_Row,_Row_Your_Boat
+M:6/8
+L:1/8
+Q:3/8=66
+K:C
+C3 C3 | C2D E3 | E2D E2F | G6 |
+w: Row, row, row your boat, gen-tly down the stream.
+ccc GGG | EEE CCC | G2F E2D | C6 |]
+w: Mer-ri-ly, mer-ri-ly, mer-ri-ly, mer-ri-ly, life is but a dream.
+
+X:15
+%%id itsy-bitsy-spider
+%%icon 🕷️
+T:The Itsy Bitsy Spider
+C:Traditional
+S:https://en.wikipedia.org/wiki/Itsy_Bitsy_Spider
+M:6/8
+L:1/8
+Q:3/8=66
+K:C
+G, | C2C C2D | E3 E2E | D2C D2E | C6 |
+w: The it-sy bit-sy spi-der climbed up the wa-ter spout.
+E3 E2F | G3 G3 | F2E F2G | E6 |
+w: Down came the rain and washed the spi-der out.
+C3 C2D | E3 E3 | D2C D2E | C3 B,2B, |
+w: Out came the sun and dried up all the rain, and the
+C2C C2D | E3 E2E | D2C D2E | C5 |]
+w: it-sy bit-sy spi-der climbed up the spout a-gain.
+
+X:16
+%%id baa-baa-black-sheep
+%%icon 🐑
+T:Baa, Baa, Black Sheep
+C:Traditional
+S:https://en.wikipedia.org/wiki/Baa,_Baa,_Black_Sheep
+M:4/4
+L:1/8
+Q:1/4=88
+K:C
+C2C2 G2G2 | ABcA G4 | F2F2 E2E2 | D2D2 C4 |
+w: Baa, baa, black sheep, have you an-y wool? Yes sir, yes sir, three bags full.
+G2GG F2FF | E2EE D3D | G2GG FGAF | E2DD C4 |]
+w: One for the mas-ter, and one for the dame, and one for the lit-tle boy who lives down the lane.
+
+X:17
+%%id michael-row
+%%icon 🛶
+T:Michael, Row the Boat Ashore
+C:Traditional
+S:https://docsouth.unc.edu/church/allen/allen.html
+N:It is No. 31 in "Slave Songs of the United States" (1867); the second line is the lower voice there.
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+C E | G>E G A | G z E G | A4 | G z E G |
+w: Mi-chael, row the boat a-shore, hal-le-lu-jah. Mi-chael,
+G>E F E | D2 C D | E3 D | C2 |]
+w: row the boat a-shore, hal-le-lu-_jah.
+
+X:18
+%%id oh-susanna
+%%icon 🪕
+T:Oh! Susanna
+C:Stephen Foster
+S:https://de.wikibooks.org/wiki/Liederbuch/_Oh_Susanna
+M:4/4
+L:1/4
+Q:1/4=126
+K:C
+C/D/ | E G G>A | G E C>D | E E D C | D3 C/D/ |
+w: I_ come from A-la-ba-ma with my ban-jo on my knee. I'm_
+E G G>A | G E C>D | E E D D | C3 z |
+w: going to Loui-si-a-na, my_ true love for to see.
+F2 F2 | A A2 A | G G E C | D3 C/D/ |
+w: Oh! Su-san-na, oh don't you cry for me; I've_
+E G G>A | G E C>D | E E D D | C3 |]
+w: come from A-la-ba-ma with my ban-jo on my knee.
+
+X:19
+%%id kumbaya
+%%icon 🔥
+T:Kumbaya
+C:Traditional
+S:https://de.wikibooks.org/wiki/Liederbuch/_Kumbaya_my_Lord
+N:It was sung by 1926: https://blogs.loc.gov/folklife/2018/02/kumbaya-history-of-an-old-song/
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+C E | G>G G2- | G2 A A | G4- | G2 C E |
+w: Kum-ba-ya, my Lord,_ kum-ba-ya._ Kum-ba-
+G>G G2- | G2 F E | D4- | D2 C E |
+w: ya, my Lord,_ kum-ba-ya._ Kum-ba-
+G>G G2- | G2 A A | G4- | G2 F2 | E C D D | C4 |]
+w: ya, my Lord,_ kum-ba-ya._ Oh, Lord,_ kum-ba-ya.
+
+X:20
+%%id long-long-ago
+%%icon 🕰️
+T:Long, Long Ago
+C:Thomas Haynes Bayly
+S:https://de.wikibooks.org/wiki/Liederbuch/_Long_Long_Ago
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+C C/D/ E E/F/ | G A/G/ E2 | G F/E/ D2 | F E/D/ C2 |
+w: Tell me the tales that to me were so dear, long, long a-go, long, long a-go.
+C C/D/ E E/F/ | G A/G/ E2 | G F/E/ D E/D/ | C4 |
+w: Sing me the songs I de-light-ed to hear, long, long a-go, long a-go.
+G F/E/ D G,/G,/ | F E/D/ C2 | G F/E/ D G,/G,/ | F E/D/ C2 |
+w: Now you are come, all my grief is re-moved, let me for-get that so long you have roved.
+C C/D/ E E/F/ | G A/G/ E2 | G F/E/ D E/D/ | C4 |]
+w: Let me be-lieve that you love as you loved, long, long a-go, long a-go.
+
+X:21
+%%id old-macdonald
+%%icon 🐄
+T:Old MacDonald Had a Farm
+C:Traditional
+S:https://www.synthesizernotes.com/old-macdonald-had-a-farm-piano.html
+M:4/4
+L:1/4
+Q:1/4=116
+K:G
+G G G D | E E D2 | B B A A | G3 D |
+w: Old Mac-Don-ald had a farm, E-I-E-I-O! And
+G G G D | E E D2 | B B A A | G3 D/D/ |
+w: on that farm he had a cow, E-I-E-I-O! With a
+G G G D/D/ | G G G2 | G/G/ G G/G/ G | G/G/G/G/ G G |
+w: moo moo here and a moo moo there, here a moo, there a moo, ev-'ry-where a moo moo.
+G G G D | E E D2 | B B A A | G4 |]
+w: Old Mac-Don-ald had a farm, E-I-E-I-O!
+
+X:22
+%%id happy-birthday
+%%icon 🎂
+T:Happy Birthday
+C:Mildred J. Hill
+S:https://en.wikipedia.org/wiki/Happy_Birthday_to_You
+N:The tune was printed in 1893 as "Good Morning to All".
+M:3/4
+L:1/4
+Q:1/4=90
+K:C
+G/>G/ | A G c | B2 G/>G/ | A G d | c2 G/>G/ |
+w: Hap-py birth-day to you, hap-py birth-day to you, hap-py
+g e c | B A f/>f/ | e c d | c3 |]
+w: birth-day, dear some-one, hap-py birth-day to you!
+
+X:23
+%%id hickory-dickory-dock
+%%icon 🐭
+T:Hickory Dickory Dock
+C:Traditional
+S:https://en.wikipedia.org/wiki/Hickory_Dickory_Dock
+M:6/8
+L:1/8
+Q:3/8=60
+K:C
+EFG GAB | c3- c2G | EFG GAB | c3- c2G |
+w: Hick-o-ry dick-o-ry dock,_ the mouse_ ran up_ the clock._ The
+c2c B2B | A2A G3 | GAG FED | C6 |]
+w: clock struck one, the mouse ran down, hick-o-ry dick-o-ry dock.
+
+X:24
+%%id pop-goes-the-weasel
+%%icon 🎉
+T:Pop! Goes the Weasel
+C:Traditional
+S:https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel
+M:6/8
+L:1/8
+Q:3/8=66
+K:C
+C2C D2D | EGE C3 | C2C D2D | E3 Cz2 |
+w: Half a pound of tup-pen-ny rice, half a pound of trea-cle.
+C2C D2D | EGE C3 | Az2 D2F | E3 Cz2 |]
+w: That's the way the mon-_ey goes. Pop! Goes the wea-sel.
+
+X:25
+%%id amazing-grace
+%%icon 🕊️
+T:Amazing Grace
+C:Traditional
+S:https://en.wikipedia.org/wiki/Amazing_Grace
+M:3/4
+L:1/4
+Q:1/4=80
+K:G
+D | G2 B/G/ | B2 A | G2 E | D2 D |
+w: A-ma-zing_ grace! How sweet the sound, that
+G2 B/G/ | B2 A | d2 B | d>B d/B/ | G2 D |
+w: saved a_ wretch like me! I once_ was_ lost, but
+E>G G/E/ | D2 D | G2 B/G/ | B2 A | G2 |]
+w: now_ am_ found, was blind, but_ now I see.
+
+X:26
+%%id auld-lang-syne
+%%icon 🎆
+T:Auld Lang Syne
+C:Traditional
+S:https://en.wikipedia.org/wiki/Auld_Lang_Syne
+M:4/4
+L:1/4
+Q:1/4=96
+K:F
+C | F>F F A | G>F G A | F>F A c | d3 d |
+w: Should auld ac-quain-tance be for-got, and nev-er brought to mind? Should
+c>A A F | G>F G A | F>D D C | F3 d |
+w: auld ac-quain-tance be for-got, and auld_ lang_ syne? For
+c>A A F | G>F G d | c>A A c | d3 d |
+w: auld_ lang_ syne, my dear, for auld_ lang_ syne, we'll
+c>A A F | G>F G A | F>D D C | F3 |]
+w: take a cup of kind-ness yet, for auld_ lang_ syne.
+
+X:27
+%%id brahms-lullaby
+%%icon 💤
+T:Brahms' Lullaby
+C:Johannes Brahms
+S:https://en.wikipedia.org/wiki/Brahms'_Lullaby
+M:3/4
+L:1/4
+Q:1/4=76
+K:C
+E/E/ | G>E E | G z E/G/ | c B>A | A G D/E/ |
+w: Lul-la-by and good night, with_ ros-es be-dight,_ with_
+F D D/E/ | F z D/F/ | B/A/ G B | c z C/C/ |
+w: lil-ies o'er_ spread is_ ba-_by's wee bed. Lay thee
+c2 A/F/ | G2 E/C/ | F G A | G2 C/C/ |
+w: down now and rest, may thy slum-ber be blessed; lay thee
+c2 A/F/ | G2 E/C/ | F E D | C2 |]
+w: down now and rest, may thy slum-ber be blessed.
+
+X:28
+%%id silent-night
+%%icon 🌟
+T:Silent Night
+C:Franz Xaver Gruber
+S:https://en.wikipedia.org/wiki/Silent_Night
+M:6/8
+L:1/8
+Q:3/8=44
+K:C
+G>AG E3 | G>AG E3 | d2d B3 | c2c G3 |
+w: Si-_lent night, ho-_ly night, all is calm, all is bright.
+A2A c>BA | G>AG E3 | A2A c>BA | G>AG E3 |
+w: Round yon Vir-_gin, Moth-er and Child, Ho-ly In-fant, so ten-der and mild,
+d2d f>dB | c3 e3 | c>GE G>FD | C6 |]
+w: sleep in heav-en-ly peace,_ sleep_ in heav-en-ly peace.
+
+X:29
+%%id joy-to-the-world
+%%icon 🌍
+T:Joy to the World
+C:Lowell Mason
+S:https://en.wikipedia.org/wiki/Joy_to_the_World
+M:4/4
+L:1/8
+Q:1/4=92
+K:C
+c2B>A G3F | E2D2 C3G | A3A B3B | c4- c3c |
+w: Joy to the world! the Lord is come; let earth re-ceive her King;_ let
+cBAG G>FEc | cBAG G>FEE | EEEE/F/ G3F/E/ | DDDD/E/ F3E/D/ |
+w: ev-_'ry_ heart_ _ pre-pare_ Him_ room,_ _ and heav'n and na-ture_ sing, and_ heav'n and na-ture_ sing, and_
+Ec2A G>FEF | E2D2 C4 |]
+w: heav'n,_ and heav'n,_ and na-_ture sing.
+
+X:30
+%%id we-wish-you
+%%icon 🎁
+T:We Wish You a Merry Christmas
+C:Traditional
+S:https://www.haolingsheng.com/gepu/violin/we-wish-you-a-merry-christmas.html
+M:3/4
+L:1/8
+Q:1/4=120
+K:C
+G,2 | C2 CD CB, | A,2 A,2 A,2 | D2 DE DC | B,2 G,2 G,2 |
+w: We wish you a mer-ry Christ-mas, we wish you a mer-ry Christ-mas, we
+E2 EF ED | C2 A,2 G,G, | A,2 D2 B,2 | C4 G,2 |
+w: wish you a mer-ry Christ-mas and a hap-py New Year! Good
+C2 C2 C2 | B,4 B,2 | C2 B,2 A,2 | G,4 D2 |
+w: tid-ings we bring to you and your kin; good
+E2 D2 C2 | G2 G,2 G,G, | A,2 D2 B,2 | C4 G,2 |
+w: tid-ings for Christ-mas and a hap-py New Year! We
+C2 CD CB, | A,2 A,2 A,2 | D2 DE DC | B,2 G,2 G,2 |
+w: wish you a mer-ry Christ-mas, we wish you a mer-ry Christ-mas, we
+E2 EF ED | C2 A,2 G,G, | A,2 D2 B,2 | C4 |]
+w: wish you a mer-ry Christ-mas and a hap-py New Year!
+
+X:31
+%%id good-king-wenceslas
+%%icon 👑
+T:Good King Wenceslas
+C:Traditional
+S:https://github.com/jukedeck/nottingham-dataset
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+C C C D | C C G,2 | A, G, A, B, | C2 C2 |
+w: Good King Wen-ces-las looked out, on the Feast of Ste-phen,
+C C C D | C C G,2 | A, G, A, B, | C2 C2 |
+w: when the snow lay round a-bout, deep and crisp and e-ven.
+G F E D | E D C2 | A, G, A, B, | C2 C2 |
+w: Bright-ly shone the moon that night, though the frost was cru-el,
+G, G, A, B, | C C D2 | G F E D | C2 F2 | C4 |]
+w: when a poor man came in sight, gath-'ring win-ter fu-_el.
+
+X:32
+%%id deck-the-halls
+%%icon 🎄
+T:Deck the Halls
+C:Traditional
+S:https://github.com/jukedeck/nottingham-dataset
+M:4/4
+L:1/4
+Q:1/4=120
+K:C
+G>F E D | C D E C | D/E/F/D/ E>D | C B, C2 |
+w: Deck the halls with boughs of hol-ly, fa la la la la, la la la la.
+G>F E D | C D E C | D/E/F/D/ E>D | C B, C2 |
+w: 'Tis the sea-son to be jol-ly, fa la la la la, la la la la.
+D>E F D | E>F G D | E/F/G A/B/c | B A G2 |
+w: Don we now our gay ap-par-el, fa la la, la la la, la la la.
+G>F E D | C D E C | D/E/F/D/ E>D | C B, C2 |]
+w: Troll the an-cient Yule-tide car-ol, fa la la la la, la la la la.
+
+X:33
+%%id away-in-a-manger
+%%icon 🐮
+T:Away in a Manger
+C:Traditional, printed by James R. Murray (1887)
+S:https://en.wikipedia.org/wiki/Away_in_a_Manger
+M:3/4
+L:1/4
+Q:1/4=92
+K:F
+c | c>B A | A>G F | F E D | C2 C | C>D C | C G E | D C F | A2 c |
+w: A-way in a man-ger, no crib for a bed, the lit-tle Lord Je-sus laid down His sweet head. The
+c>B A | A>G F | F E D | C2 C | B>A G | A G F | G D E | F2 |]
+w: stars in the sky_ looked down where He lay, the lit-tle Lord Je-sus, a-sleep on the hay.
+
+X:34
+%%id o-christmas-tree
+%%icon 🌲
+T:O Christmas Tree
+C:Traditional
+S:https://en.wikipedia.org/wiki/O_Tannenbaum
+N:The second line of the words was written for this app and has its licence.
+M:3/4
+L:1/8
+Q:1/4=88
+K:F
+C | F>F F2 G2 | A>A A3 A | GA B2 E2 | G2 F2 z c |
+w: O Christ-mas tree, O Christ-mas tree, how love-ly are your branch-es! You're
+cA d3 c | cB B3 B | BG c3 B | BA A2 z C |
+w: green when sum-mer sun is high, and green when win-ter snow-flakes fly. O
+F>F F2 G2 | A>A A3 A | GA B2 E2 | G2 F2 z |]
+w: Christ-mas tree, O Christ-mas tree, how love-ly are your branch-es!
+
+X:35
+%%id my-bonnie
+%%icon 🌊
+T:My Bonnie Lies over the Ocean
+C:Traditional
+S:https://en.wikipedia.org/wiki/My_Bonnie_Lies_over_the_Ocean
+M:3/4
+L:1/4
+Q:1/4=126
+K:F
+C | A G F | G F D | C A,2- | A,2 C | A G F | F E F | G3- | G2 C |
+w: My Bon-nie lies o-ver the o-cean,_ my Bon-nie lies o-ver the sea,_ my
+A G F | G F D | C A,2- | A,2 C | D G F | E D E | F3- | F2 z |
+w: Bon-nie lies o-ver the o-cean,_ oh, bring back my Bon-nie to me._
+C3 | F3 | D3 | G3 | E E E | E D E | F2 G | A3 |
+w: Bring back, bring back, bring back my Bon-nie to me, to me.
+C3 | F3 | D3 | G3 | E E E | E D E | F3- | F2 |]
+w: Bring back, bring back, bring back my Bon-nie to me._
+
+X:36
+%%id skye-boat-song
+%%icon 🏝️
+T:The Skye Boat Song
+C:Traditional, words by Harold Boulton
+S:https://de.wikibooks.org/wiki/Liederbuch/_The_Skye_Boat_Song
+M:6/8
+L:1/8
+Q:3/8=52
+K:C
+G,>A,G, C2C/C/ | D>ED G3 | E>DE A,2A, | G,6 |
+w: Speed, bon-nie boat, like a bird on the wing, on-ward, the sail-ors cry.
+G,>A,G, C2C | D>ED G3 | E>DE A,2A, | G,6 |
+w: Car-ry the lad that's born to be king o-ver the sea to Skye.
+E>CE E3 | D>B,D D3 | C>A,C C2C | A,6 |
+w: Loud the winds howl, loud the waves roar, thun-der-claps rend the air;
+E>CE E3 | D>B,D D3 | C>A,C C2C | A,3 G,3 |]
+w: baf-fled, our foes stand by the shore, fol-low they will not dare._
+
+X:37
+%%id alouette
+%%icon 🪶
+T:Alouette
+C:Traditional
+S:https://en.wikipedia.org/wiki/Alouette_(song)
+M:4/4
+L:1/8
+Q:1/4=104
+K:C
+C3D E2E2 | DCDE C2G,2 | C3D E2E2 | DCDE C4 |
+w: A-lou-et-te, gen-tille a-lou-et-te, a-lou-et-te, je te plu-me-rai.
+CCCC CEG2 | GAGF EDC2 | GGG2 G,G,G,2 | GGG2 G,G,G,2 | G2F2 E2D2 |
+w: Je te plu-me-rai la tête, je te plu-me-rai la tête, et la tête, et la tête, a-lou-ette, a-lou-ette, ah!_ _ _
+C3D E2E2 | DCDE C2G,2 | C3D E2E2 | DCDE C4 |]
+w: A-lou-et-te, gen-tille a-lou-et-te, a-lou-et-te, je te plu-me-rai.
+
+X:38
+%%id fur-elise-opening
+%%icon 🌹
+T:Für Elise (first theme)
+C:Ludwig van Beethoven
+S:https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931
+N:The notes for the right hand only.
+M:3/8
+L:1/16
+Q:1/8=70
+K:Am
+e^d | e^deB=dc | A2z CEA | B2z E^GB | c2z Ee^d |
+e^deB=dc | A2z CEA | B2z EcB | A4 |]
+
+X:39
+%%id mary-two-hands
+%%icon 🐑
+T:Mary Had a Little Lamb (two hands)
+C:Traditional
+S:https://www.synthesizernotes.com/mary-had-a-little-lamb-piano.html
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+[V:RH] E D C D | E E E2 | D D D2 | E G G2 |
+w: Mar-y had a lit-tle lamb, lit-tle lamb, lit-tle lamb,
+[V:LH] C,4 | C,4 | G,4 | C,4 |
+[V:RH] E D C D | E E E E | D D E D | C4 |]
+w: Mar-y had a lit-tle lamb, its fleece was white as snow.
+[V:LH] C,4 | C,4 | G,4 | C,4 |]
+
+X:40
+%%id aunt-rhody-two-hands
+%%icon 🦢
+T:Go Tell Aunt Rhody (two hands)
+C:Traditional
+S:https://abcnotation.com/tunePage?a=sniff.numachi.com/~rickheit/dtrad/abc_dtrad.tar.gz/abc_dtrad/AUNTRODY/0000
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=92
+K:C
+[V:RH] E2 E D | C2 C2 | D2 D F | E D C2 |
+w: Go tell Aunt Rho-dy, go tell Aunt Rho-_dy,
+[V:LH] C,4 | C,4 | G,4 | C,4 |
+[V:RH] G2 G F | E2 C C | D F E D | C4 |]
+w: go tell Aunt Rho-dy the old gray goose is dead.
+[V:LH] C,4 | C,4 | G,4 | C,4 |]
+
+X:41
+%%id lightly-row-two-hands
+%%icon 🚣
+T:Lightly Row (two hands)
+C:Traditional
+S:https://de.wikipedia.org/wiki/Hänschen_klein
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=92
+K:C
+[V:RH] G E E2 | F D D2 | C D E F | G G G2 |
+w: Light-ly row, light-ly row, o'er the glas-sy waves we go;
+[V:LH] C,4 | G,4 | C,4 | C,4 |
+[V:RH] G E E2 | F D D2 | C E G G | C4 |
+w: smooth-ly glide, smooth-ly glide, on the si-lent tide.
+[V:LH] C,4 | G,4 | C,2 G,2 | C,4 |
+[V:RH] D D D D | D E F2 | E E E E | E F G2 |
+w: Let the winds and wa-ters be min-gled with our mel-o-dy;
+[V:LH] G,4 | G,4 | C,4 | C,4 |
+[V:RH] G E E2 | F D D2 | C E G G | C4 |]
+w: sing and float, sing and float, in our lit-tle boat.
+[V:LH] C,4 | G,4 | C,2 G,2 | C,4 |]
+
+X:42
+%%id saints-two-hands
+%%icon 🎺
+T:When the Saints Go Marching In (two hands)
+C:Traditional
+S:https://de.wikipedia.org/wiki/When_the_Saints_Go_Marching_In
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+[V:RH] z C E F | G4 | z C E F | G4 |
+w: Oh when the saints go march-ing in,
+[V:LH] z4 | C,4 | z4 | C,4 |
+[V:RH] z C E F | G2 E2 | C2 E2 | D4 |
+w: oh when the saints go march-ing in,
+[V:LH] z4 | C,4 | C,4 | G,4 |
+[V:RH] z E E D | C4 | E2 G2 | G F3 |
+w: I want to be in that num-ber,
+[V:LH] z4 | C,4 | C,4 | F,4 |
+[V:RH] z2 E F | G2 E2 | C2 D2 | C4 |]
+w: when the saints go march-ing in.
+[V:LH] z4 | C,4 | G,4 | C,4 |]
+
+X:43
+%%id twinkle-two-hands
+%%icon ⭐
+T:Twinkle, Twinkle, Little Star (two hands)
+C:Traditional
+S:https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=92
+K:C
+[V:RH] C C G G | A A G2 | F F E E | D D C2 |
+w: Twin-kle, twin-kle, lit-tle star, how I won-der what you are!
+[V:LH] C,4 | F,2 C,2 | F,2 C,2 | G,2 C,2 |
+[V:RH] G G F F | E E D2 | G G F F | E E D2 |
+w: Up a-bove the world so high, like a dia-mond in the sky.
+[V:LH] C,2 F,2 | C,2 G,2 | C,2 F,2 | C,2 G,2 |
+[V:RH] C C G G | A A G2 | F F E E | D D C2 |]
+w: Twin-kle, twin-kle, lit-tle star, how I won-der what you are!
+[V:LH] C,4 | F,2 C,2 | F,2 C,2 | G,2 C,2 |]
+
+X:44
+%%id london-bridge-two-hands
+%%icon 🌉
+T:London Bridge (two hands)
+C:Traditional
+S:https://en.wikipedia.org/wiki/London_Bridge_Is_Falling_Down
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+[V:RH] G>A G F | E F G2 | D E F2 | E F G2 |
+w: Lon-don Bridge is fall-ing down, fall-ing down, fall-ing down,
+[V:LH] C,4 | C,4 | G,4 | C,4 |
+[V:RH] G>A G F | E F G2 | D2 G2 | E C3 |]
+w: Lon-don Bridge is fall-ing down, my fair la-dy.
+[V:LH] C,4 | C,4 | G,4 | C,4 |]
+
+X:45
+%%id jingle-bells-two-hands
+%%icon 🔔
+T:Jingle Bells (chorus, two hands)
+C:James Lord Pierpont
+S:https://pages.cpsc.ucalgary.ca/~bdstephe/217_F26/jingle_bells_with_lyrics.abc
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=112
+K:C
+[V:RH] E E E2 | E E E2 | E G C>D | E4 |
+w: Jin-gle bells, jin-gle bells, jin-gle all the way!
+[V:LH] C,4 | C,4 | C,4 | C,4 |
+[V:RH] F F F>F | F E E E/E/ | E D D E | D2 G2 |
+w: Oh, what fun it is to ride in a one-horse o-pen sleigh, hey!
+[V:LH] F,4 | C,4 | G,4 | G,4 |
+[V:RH] E E E2 | E E E2 | E G C>D | E4 |
+w: Jin-gle bells, jin-gle bells, jin-gle all the way!
+[V:LH] C,4 | C,4 | C,4 | C,4 |
+[V:RH] F F F>F | F E E E/E/ | G G F D | C4 |]
+w: Oh, what fun it is to ride in a one-horse o-pen sleigh!
+[V:LH] F,4 | C,4 | G,4 | C,4 |]
+
+X:46
+%%id ode-to-joy-two-hands
+%%icon 😊
+T:Ode to Joy (two hands)
+C:Ludwig van Beethoven
+S:https://en.wikipedia.org/wiki/Ode_to_Joy
+N:The left hand was written for this app and has its licence. The tie into the last line is left out.
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+[V:RH] E E F G | G F E D | C C D E | E>D D2 |
+[V:LH] C,4 | G,4 | C,4 | G,4 |
+[V:RH] E E F G | G F E D | C C D E | D>C C2 |
+[V:LH] C,4 | G,4 | C,4 | G,2 C,2 |
+[V:RH] D D E C | D E/F/ E C | D E/F/ E D | C D G,2 |
+[V:LH] G,2 C,2 | G,2 C,2 | G,2 C,2 | z4 |
+[V:RH] E E F G | G F E D | C C D E | D>C C2 |]
+[V:LH] C,4 | G,4 | C,4 | G,2 C,2 |]
+
+X:47
+%%id aunt-rhody-chords
+%%icon 🦢
+T:Go Tell Aunt Rhody (with chords)
+C:Traditional
+S:https://abcnotation.com/tunePage?a=sniff.numachi.com/~rickheit/dtrad/abc_dtrad.tar.gz/abc_dtrad/AUNTRODY/0000
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=92
+K:C
+[V:RH] E2 E D | C2 C2 | D2 D F | E D C2 |
+w: Go tell Aunt Rho-dy, go tell Aunt Rho-_dy,
+[V:LH] [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 |
+[V:RH] G2 G F | E2 C C | D F E D | C4 |]
+w: go tell Aunt Rho-dy the old gray goose is dead.
+[V:LH] [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 |]
+
+X:48
+%%id lightly-row-chords
+%%icon 🚣
+T:Lightly Row (with chords)
+C:Traditional
+S:https://de.wikipedia.org/wiki/Hänschen_klein
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=92
+K:C
+[V:RH] G E E2 | F D D2 | C D E F | G G G2 |
+w: Light-ly row, light-ly row, o'er the glas-sy waves we go;
+[V:LH] [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 | [C,E,G,]4 |
+[V:RH] G E E2 | F D D2 | C E G G | C4 |
+w: smooth-ly glide, smooth-ly glide, on the si-lent tide.
+[V:LH] [C,E,G,]4 | [F,G,]4 | [C,E,G,]2 [F,G,]2 | [C,E,G,]4 |
+[V:RH] D D D D | D E F2 | E E E E | E F G2 |
+w: Let the winds and wa-ters be min-gled with our mel-o-dy;
+[V:LH] [F,G,]4 | [F,G,]4 | [C,E,G,]4 | [C,E,G,]4 |
+[V:RH] G E E2 | F D D2 | C E G G | C4 |]
+w: sing and float, sing and float, in our lit-tle boat.
+[V:LH] [C,E,G,]4 | [F,G,]4 | [C,E,G,]2 [F,G,]2 | [C,E,G,]4 |]
+
+X:49
+%%id london-bridge-chords
+%%icon 🌉
+T:London Bridge (with chords)
+C:Traditional
+S:https://en.wikipedia.org/wiki/London_Bridge_Is_Falling_Down
+N:The left hand was written for this app and has its licence.
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+[V:RH] G>A G F | E F G2 | D E F2 | E F G2 |
+w: Lon-don Bridge is fall-ing down, fall-ing down, fall-ing down,
+[V:LH] [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 |
+[V:RH] G>A G F | E F G2 | D2 G2 | E C3 |]
+w: Lon-don Bridge is fall-ing down, my fair la-dy.
+[V:LH] [C,E,G,]4 | [C,E,G,]4 | [F,G,]4 | [C,E,G,]4 |]

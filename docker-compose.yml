@@ -1,0 +1,16 @@
+# docker compose up -d --build, then open http://localhost:8080. Settings go into .env, see .env.example.
+services:
+  piano-teacher:
+    build: .
+    image: piano-teacher
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      TZ: ${TZ:-UTC}
+      NODE_TOKEN: ${NODE_TOKEN:-}
+    volumes:
+      - data:/data
+
+volumes:
+  data: # children, progress, imported songs, your own lessons, pictures and voices
