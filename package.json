@@ -1,6 +1,6 @@
 {
   "name": "piano-teacher",
-  "version": "0.11.1",
+  "version": "0.11.2",
   "private": true,
   "type": "module",
   "description": "A piano teacher for young children that runs at home: the next key lights up and the song waits for it",
@@ -42,5 +42,10 @@
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "@fastify/static": {
+      "glob": "^15.0.14"
+    }
   }
 }

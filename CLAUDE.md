@@ -87,6 +87,9 @@ docs/              — running it, own content, how it teaches, other apps
   `chrome://flags/#unsafely-treat-insecure-origin-as-secure`. iPads never do.
 - `@tonejs/midi` is CommonJS: use the default import, and name scratch scripts
   that import project code `.mts`.
+- `overrides` in package.json gives `@fastify/static` the newer glob 15, because
+  its version 11.0.0 asks for 14, which has known security problems. Take it out
+  when a newer 11 asks for 15 itself.
 - `attempt.at` is UTC; a day of practice ends at midnight in the time zone `TZ`.
 - In the browser tests `count()` does not wait. Call `waitFor()` first.
 
