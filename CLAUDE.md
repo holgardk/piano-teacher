@@ -69,8 +69,8 @@ docs/              — running it, own content, how it teaches, other apps
 
 ## Commands
 
-- `npm test` and `npm run typecheck` after every change, `npm run e2e` (two
-  minutes) after a change to a screen or the server
+- `npm test` and `npm run typecheck` after every change, `npm run e2e` (about
+  four minutes) after a change to a screen or the server
 - `tools/midi-test.mjs` after a change to `web/src/bus.ts`: the app with the piano
   plugged into the same computer, through a real MIDI port (how: top of the file)
 - `npm run songs` after a change in `library/`, `tools/make-songs.ts`, or

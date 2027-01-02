@@ -32,7 +32,7 @@ You do not need a piano. Start the server with a token, open the first lesson in
 
     npm test                  # a few seconds
     npm run typecheck
-    npm run e2e               # two minutes: the whole app in a real browser
+    npm run e2e               # about four minutes: the whole app in a real browser
 
 The last one needs bash, and once `npx playwright-core install chromium`. It has only been tried on Linux; Windows has WSL for that. If you cannot run it, send
 your change anyway: GitHub runs all of this for every pull request.
