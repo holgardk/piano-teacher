@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { api, setParentToken, type ParentOverview } from '../api';
-import { bus, rememberOwnPiano, useHubStatus } from '../bus';
+import { rememberOwnPiano, useHubStatus, useKeys } from '../bus';
 import { AVATARS, PinPad, Stars, minutes } from '../common';
 import { LADDERS } from '../../../shared/copycat';
 import { deckFor } from '../../../shared/notes';
@@ -159,7 +159,7 @@ function PianoTab({ colors, onColors }: { colors: KeyColors; onColors: (c: KeyCo
   const [last, setLast] = useState('');
   const [draft, setDraft] = useState<KeyColors>(colors);
   const [saved, setSaved] = useState('');
-  useEffect(() => bus.subscribe((e) => { if (e.type === 'on' && e.vel > 0) setLast(`${NOTE_NAMES[e.pitch % 12]}${Math.floor(e.pitch / 12) - 1} · velocity ${e.vel} · from ${e.source}`); }), []);
+  useKeys((e) => { if (e.type === 'on' && e.vel > 0) setLast(`${NOTE_NAMES[e.pitch % 12]}${Math.floor(e.pitch / 12) - 1} · velocity ${e.vel} · from ${e.source}`); });
   const white = [0, 2, 4, 5, 7, 9, 11];
   const own = {
     off: 'not used',

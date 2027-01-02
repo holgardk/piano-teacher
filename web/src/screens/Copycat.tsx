@@ -1,7 +1,7 @@
 import { useEffect, useReducer, useRef, useState } from 'preact/hooks';
 import { api } from '../api';
 import { chime, noteOff, noteOn, say, speaking, stopSpeaking } from '../audio';
-import { bus } from '../bus';
+import { useKeys } from '../bus';
 import { Confetti, LoadFailed, PianoBadge } from '../common';
 import { HandSign } from '../Hand';
 import { Keyboard } from '../Keyboard';
@@ -164,13 +164,9 @@ function Round({ profile, colors, climbed, onDone, onExit }: { profile: Profile;
     begin();
     return hush;
   }, []);
-  useEffect(
-    () =>
-      bus.subscribe((e) => {
-        if (e.type === 'on' && e.vel > 0 && open.current) react(round.press(e.pitch, e.t), e.pitch);
-      }),
-    [],
-  );
+  useKeys((e) => {
+    if (e.type === 'on' && e.vel > 0 && open.current) react(round.press(e.pitch, e.t), e.pitch);
+  });
 
   const { step, hand, pitches, beats, fingers } = round.copy;
   const listening = state === 'listen';

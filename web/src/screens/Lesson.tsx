@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { api } from '../api';
-import { bus } from '../bus';
+import { bus, useKeys } from '../bus';
 import { chime, say, stopSpeaking } from '../audio';
 import { Keyboard } from '../Keyboard';
 import { Hands } from '../Hand';
@@ -9,7 +9,7 @@ import { LoadFailed, PianoBadge, coachText } from '../common';
 import type { BlackNotes } from '../../../shared/notes';
 import { CLEAN_ROUNDS, Drill, WaitSession, type Stretch } from '../../../shared/scoring';
 import { keyWindows } from '../../../shared/songs';
-import type { Hand, Help, InputEvent, InputSource, KeyColors, Lesson, PlayMode, Profile } from '../../../shared/types';
+import type { Hand, Help, InputSource, KeyColors, Lesson, PlayMode, Profile } from '../../../shared/types';
 
 export interface LessonOutcome {
   lesson: Lesson;
@@ -67,34 +67,26 @@ export function pressHandlers() {
 
 export function usePressed(): Set<number> {
   const [pressed, setPressed] = useState<Set<number>>(new Set());
-  useEffect(
-    () =>
-      bus.subscribe((e) => {
-        if (e.type === 'cc') return;
-        setPressed((prev) => {
-          const next = new Set(prev);
-          if (e.type === 'on' && e.vel > 0) next.add(e.pitch);
-          else next.delete(e.pitch);
-          return next;
-        });
-      }),
-    [],
-  );
+  useKeys((e) => {
+    if (e.type === 'cc') return;
+    setPressed((prev) => {
+      const next = new Set(prev);
+      if (e.type === 'on' && e.vel > 0) next.add(e.pitch);
+      else next.delete(e.pitch);
+      return next;
+    });
+  });
   return pressed;
 }
 
 /** The time at the piano so far, in seconds: the pauses between presses, up to 20 seconds each. */
 export function usePlayTime(): () => number {
   const time = useRef({ ms: 0, last: Date.now() });
-  useEffect(
-    () =>
-      bus.subscribe(() => {
-        const now = Date.now();
-        time.current.ms += Math.min(now - time.current.last, 20000);
-        time.current.last = now;
-      }),
-    [],
-  );
+  useKeys(() => {
+    const now = Date.now();
+    time.current.ms += Math.min(now - time.current.last, 20000);
+    time.current.last = now;
+  });
   return () => Math.round(time.current.ms / 1000);
 }
 
@@ -204,32 +196,28 @@ export function LessonScreen({ profile, lessonId, colors, black, help = 'full', 
     else timer.current = window.setTimeout(() => restart(l), REST_MS);
   };
 
-  useEffect(
-    () =>
-      bus.subscribe((e: InputEvent) => {
-        const s = session.current;
-        if (!s || !lesson || finished.current) return;
-        const now = Date.now();
-        active.current.ms += Math.min(now - active.current.last, 20000);
-        active.current.last = now;
-        const before = s.current;
-        const r = s.feed(e);
-        if (r.kind === 'wrong') {
-          setWrong(r.pitch);
-          setWrongOnStep((n) => n + 1);
-          setTimeout(() => setWrong((w) => (w === r.pitch ? null : w)), 450);
-        } else if (r.kind === 'apart') {
-          setApart(true);
-          say(...TOGETHER_CUE, profile.voice);
-        } else if (r.kind === 'correct') {
-          advanced(s, before);
-          if (lesson.steps[first + before].kind !== 'position') chime(r.done ? 'done' : 'ok');
-          if (r.done && only) roundDone(lesson, only, s.stats().wrong);
-          else if (r.done) pieceDone(lesson, s);
-        }
-      }),
-    [lesson],
-  );
+  useKeys((e) => {
+    const s = session.current;
+    if (!s || !lesson || finished.current) return;
+    const now = Date.now();
+    active.current.ms += Math.min(now - active.current.last, 20000);
+    active.current.last = now;
+    const before = s.current;
+    const r = s.feed(e);
+    if (r.kind === 'wrong') {
+      setWrong(r.pitch);
+      setWrongOnStep((n) => n + 1);
+      setTimeout(() => setWrong((w) => (w === r.pitch ? null : w)), 450);
+    } else if (r.kind === 'apart') {
+      setApart(true);
+      say(...TOGETHER_CUE, profile.voice);
+    } else if (r.kind === 'correct') {
+      advanced(s, before);
+      if (lesson.steps[first + before].kind !== 'position') chime(r.done ? 'done' : 'ok');
+      if (r.done && only) roundDone(lesson, only, s.stats().wrong);
+      else if (r.done) pieceDone(lesson, s);
+    }
+  }, [lesson]);
 
   const leave = () => {
     postTime();

@@ -1,7 +1,7 @@
 import { useEffect, useReducer, useRef, useState } from 'preact/hooks';
 import { api } from '../api';
 import { chime, noteOff, noteOn, say, stopSpeaking } from '../audio';
-import { bus } from '../bus';
+import { useKeys } from '../bus';
 import { Confetti, LoadFailed, PianoBadge, localDay } from '../common';
 import { Keyboard } from '../Keyboard';
 import { OneNote } from '../Staff';
@@ -105,26 +105,22 @@ function Round({ profile, colors, states, onDone, onExit }: { profile: Profile; 
     onDone(round.states);
   };
 
-  useEffect(
-    () =>
-      bus.subscribe((e) => {
-        if (e.type !== 'on' || e.vel === 0) return;
-        const { helped, question } = round;
-        const r = round.press(e.pitch);
-        if (r === 'wrong') {
-          setWrong(e.pitch);
-          setTimeout(() => setWrong((w) => (w === e.pitch ? null : w)), 450);
-          if (!helped) cue(profile.voice);
-        } else if (r === 'right') {
-          hush();
-          chime('ok');
-          say(`name-${question.card.id}`, question.card.name, profile.voice);
-          later(REST_MS, goOn);
-        }
-        redraw(0);
-      }),
-    [],
-  );
+  useKeys((e) => {
+    if (e.type !== 'on' || e.vel === 0) return;
+    const { helped, question } = round;
+    const r = round.press(e.pitch);
+    if (r === 'wrong') {
+      setWrong(e.pitch);
+      setTimeout(() => setWrong((w) => (w === e.pitch ? null : w)), 450);
+      if (!helped) cue(profile.voice);
+    } else if (r === 'right') {
+      hush();
+      chime('ok');
+      say(`name-${question.card.id}`, question.card.name, profile.voice);
+      later(REST_MS, goOn);
+    }
+    redraw(0);
+  });
 
   const reads = profile.readingMode !== 'pre';
   const answered = round.helped || round.found;

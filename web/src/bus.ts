@@ -1,6 +1,6 @@
 // One input bus for every way a key can be pressed: the Piano Node (real piano), Web MIDI (laptop Chrome),
 // the on-screen keyboard and the computer keyboard. Screens subscribe here and never care about the source.
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useState } from 'preact/hooks';
 import type { HubMessage, InputEvent } from '../../shared/types';
 
 type Listener = (e: InputEvent) => void;
@@ -22,6 +22,11 @@ class Bus {
 }
 
 export const bus = new Bus();
+
+/** How a screen hears the keys: from the moment it is drawn. With useEffect it would start a little later, and a quick press would get lost. */
+export function useKeys(fn: Listener, deps: unknown[] = []): void {
+  useLayoutEffect(() => bus.subscribe(fn), deps);
+}
 
 export interface HubStatus {
   hub: boolean;

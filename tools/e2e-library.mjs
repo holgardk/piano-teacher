@@ -330,11 +330,15 @@ await own.goto(`${base}/?midi=web`);
 await own.locator('.profile-card').first().click();
 await own.waitForSelector('.pill.ok');
 check(true, 'the badge says the piano is connected');
+// the key comes at the very moment the screen is drawn
+await own.evaluate(() => new MutationObserver((_, watch) => {
+  if (!document.querySelector('.key')) return;
+  watch.disconnect();
+  window.fakeMidi.input.onmidimessage({ data: [0x90, 60, 70] });
+}).observe(document.body, { childList: true, subtree: true }));
 await own.locator('.big-btn', { hasText: 'Free' }).click();
-await own.waitForSelector('.key');
-await own.evaluate(() => window.fakeMidi.input.onmidimessage({ data: [0x90, 60, 70] }));
 await own.waitForSelector('.key.pressed[data-pitch="60"]');
-check(true, 'a key on the piano goes down on the screen');
+check(true, 'a key on the piano goes down on the screen, also when it comes as the screen opens');
 await own.evaluate(() => { const { access, input } = window.fakeMidi; input.state = 'disconnected'; access.onstatechange({ port: input }); });
 await own.waitForFunction(() => !document.querySelector('.key.pressed'));
 check(true, 'pulling the cable out lets go of the key');

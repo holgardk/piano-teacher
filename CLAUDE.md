@@ -34,7 +34,7 @@ shared/            — pure functions, used by the server, the web app, the tool
   staff.ts         — where a note sits on the staff
 web/src/           — Preact + Vite
   main.tsx         — which screen is open
-  bus.ts           — one stream of key events: Piano Node, Web MIDI, touch, computer keyboard
+  bus.ts           — one stream of key events: Piano Node, Web MIDI, touch, computer keyboard. Screens listen with useKeys
   audio.ts         — sounds, metronome, voice (a family's own clips or the computer voice)
   score.ts         — lays out the notation; Staff.tsx draws it
   screens/         — Basic (home), Lesson, Beat, Listen, Library, NoteGame, Copycat, Result, Posture, Parent, ParentMusic

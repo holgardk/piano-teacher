@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { api } from '../api';
-import { bus } from '../bus';
+import { useKeys } from '../bus';
 import { chime, say, stopSpeaking, tick } from '../audio';
 import { Keyboard, keyBox } from '../Keyboard';
 import { Hands } from '../Hand';
@@ -71,22 +71,18 @@ export function BeatScreen({ profile, lessonId, colors, onExit, onFinish }: { pr
   };
 
   // Presses are judged against the piece clock, which starts after the count-in.
-  useEffect(
-    () =>
-      bus.subscribe((e) => {
-        const s = sess.current;
-        if (!s || finished.current || e.type !== 'on' || e.vel === 0) return;
-        const r = s.feed(e.pitch, performance.now() - startedAt.current);
-        if (r.kind === 'hit') {
-          laneRef.current?.querySelector(`[data-i="${r.index}"]`)?.classList.add('hit');
-          chime('ok');
-        } else if (r.kind === 'extra' && !r.due) {
-          setWrong(e.pitch);
-          setTimeout(() => setWrong((w) => (w === e.pitch ? null : w)), 450);
-        }
-      }),
-    [lesson, speed],
-  );
+  useKeys((e) => {
+    const s = sess.current;
+    if (!s || finished.current || e.type !== 'on' || e.vel === 0) return;
+    const r = s.feed(e.pitch, performance.now() - startedAt.current);
+    if (r.kind === 'hit') {
+      laneRef.current?.querySelector(`[data-i="${r.index}"]`)?.classList.add('hit');
+      chime('ok');
+    } else if (r.kind === 'extra' && !r.due) {
+      setWrong(e.pitch);
+      setTimeout(() => setWrong((w) => (w === e.pitch ? null : w)), 450);
+    }
+  }, [lesson, speed]);
 
   // One animation loop moves every bubble, ticks the metronome and ends the song.
   useEffect(() => {
